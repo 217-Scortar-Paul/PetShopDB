@@ -1,0 +1,157 @@
+-- use PetShop;
+--
+--
+--
+-- insert into Specie (Nume)
+-- values ('pisica'),
+--        ('caine'),
+--        ('pasare'),
+--        ('iepure'),
+--        ('peste'),
+--        ('tigru'),
+--        ('paianjen'),
+--        ('sarpe'),
+--        ('soparla'),
+--        ('broasca');
+--
+-- insert into Rasa (Denumire, SpecieID)
+-- values ('beagle',2),
+--        ('labrador',2),
+--        ('bichon',2),
+--        ('siameza',1),
+--        ('canar',3),
+--        ('cap de leu',4),
+--        ('clovn',5),
+--        ('bengalez',6),
+--        ('tarantula',7),
+--        ('piton',8),
+--        ('gecko',9),
+--        ('testoasa',10);
+--
+-- insert into Angajat (nume, prenume, rol)
+-- values ('Marin', 'Ana', 'vanzator'),
+--        ('Alabala', 'Portocala', 'ingrijitor animale'),
+--        ('Marin1', 'Ana1', 'vanzator'),
+--        ('Marin2', 'Ana2', 'vanzator'),
+--        ('Marin3', 'Ana3', 'ingrijitor animale'),
+--        ('Marin4', 'Ana4', 'vanzator'),
+--        ('Marin5', 'Ana5', 'ingrijitor animale'),
+--        ('Marin6', 'Ana6', 'vanzator'),
+--        ('Marin7', 'Ana7', 'veterinar'),
+--        ('Marin8', 'Ana8', 'veterinar');
+--
+-- insert into Client (Nume, Prenume)
+-- values ('NumeClient1','PrenumeClient1'),
+--        ('NumeClient2','PrenumeClient2'),
+--        ('NumeClient3','PrenumeClient3'),
+--        ('NumeClient4','PrenumeClient4'),
+--        ('NumeClient5','PrenumeClient5'),
+--        ('NumeClient6','PrenumeClient6'),
+--        ('NumeClient7','PrenumeClient7'),
+--        ('NumeClient8','PrenumeClient8'),
+--        ('NumeClient9','PrenumeClient9'),
+--        ('NumeClient10','PrenumeClient10');
+--
+-- INSERT INTO Furnizor (Nume)
+-- VALUES
+-- ('PetLine SRL'),
+-- ('Animalia Distributie'),
+-- ('ZooMaster'),
+-- ('PetFood Express'),
+-- ('GreenPet Supplies'),
+-- ('MaxiPet SRL'),
+-- ('AnimalKing'),
+-- ('PetCenter'),
+-- ('Nature Pet Shop'),
+-- ('HappyTail Distributie');
+--
+-- INSERT INTO TipProdus (Denumire)
+-- VALUES
+-- ('Hrana'),
+-- ('Jucarie'),
+-- ('Accesoriu'),
+-- ('Cosmetice'),
+-- ('Medicamente'),
+-- ('Cusca'),
+-- ('Acvariu'),
+-- ('Litiere'),
+-- ('Pat'),
+-- ('Transportor');
+--
+-- INSERT INTO Produs (Denumire, TipProdusID)
+-- VALUES
+-- ('Hrana caini Royal Canin', 1),
+-- ('Hrana pisici Whiskas', 1),
+-- ('Zgarda luminoasa', 3),
+-- ('Jucarie mingiuta', 2),
+-- ('Sampon antiparazitar', 4),
+-- ('Vitamine pentru papagali', 5),
+-- ('Cusca iepuri Deluxe', 6),
+-- ('Acvariu 50L', 7),
+-- ('Litiera automata', 8),
+-- ('Transportor mediu', 10);
+--
+-- INSERT INTO Furnizor_Produs (FurnizorID, ProdusID)
+-- VALUES
+-- (1, 1),
+-- (2, 2),
+-- (3, 3),
+-- (4, 4),
+-- (5, 5),
+-- (6, 6),
+-- (7, 7),
+-- (8, 8),
+-- (9, 9),
+-- (10, 10);
+--
+-- INSERT INTO Animal (Nume, RasaID, DataNasterii, Sex, Pret, ClientID)
+-- VALUES
+-- ('Rex', 1, '2023-06-15', 'M', 1500, 1),
+-- ('Bella', 2, '2024-01-12', 'F', 2000, 2),
+-- ('Miau', 3, '2024-03-21', 'F', 1000, 3),
+-- ('Tom', 4, '2024-05-02', 'M', 1200, 4),
+-- ('Blue', 5, '2024-07-19', 'M', 200, 5),
+-- ('Sunny', 6, '2024-08-10', 'F', 250, 6),
+-- ('Fluffy', 7, '2024-04-09', 'F', 400, 7),
+-- ('Goldy', 8, '2024-09-01', 'M', 80, 8),
+-- ('Speedy', 9, '2024-02-10', 'M', 120, 9),
+-- ('Shelly', 10, '2023-12-11', 'F', 180, 10);
+--
+-- INSERT INTO Vanzare (Total, DataVanzarii, OraVanzarii, ClientID, AngajatID)
+-- VALUES
+-- (350, '2025-10-01', '10:30', 1, 1),
+-- (120, '2025-10-02', '14:00', 2, 2),
+-- (550, '2025-10-05', '09:45', 3, 4),
+-- (230, '2025-10-06', '11:20', 4, 5),
+-- (90, '2025-10-08', '15:40', 5, 1),
+-- (420, '2025-10-09', '12:15', 6, 6),
+-- (610, '2025-10-10', '13:45', 7, 7),
+-- (310, '2025-10-11', '10:05', 8, 8),
+-- (180, '2025-10-12', '16:30', 9, 9),
+-- (260, '2025-10-13', '17:00', 10, 10);
+--
+-- INSERT INTO DetaliiVanzare (VanzareID, ProdusID, Cantitate, PretBucata)
+-- VALUES
+-- (1, 1, 1, 300),
+-- (1, 3, 1, 50),
+-- (2, 2, 1, 120),
+-- (3, 4, 2, 100),
+-- (3, 5, 1, 350),
+-- (4, 6, 1, 230),
+-- (5, 3, 1, 90),
+-- (6, 7, 1, 420),
+-- (7, 8, 1, 610),
+-- (8, 9, 1, 310);
+--
+-- INSERT INTO Recenzie (TextRecenzie, ProdusID, ClientID)
+-- VALUES
+-- ('Hrana excelenta pentru cainele meu', 1, 1),
+-- ('Pisica mea adora Whiskas', 2, 2),
+-- ('Zgarda este foarte rezistenta', 3, 3),
+-- ('Mingiuta e preferata cainelui meu', 4, 4),
+-- ('Samponul are un miros placut', 5, 5),
+-- ('Papagalul meu este mai activ datorita vitaminelor', 6, 6),
+-- ('Cusca e spatioasa si usor de curatat', 7, 7),
+-- ('Acvariul este superb si clar', 8, 8),
+-- ('Litiera automata economiseste mult timp', 9, 9),
+-- ('Transportorul e foarte practic', 10, 10);
